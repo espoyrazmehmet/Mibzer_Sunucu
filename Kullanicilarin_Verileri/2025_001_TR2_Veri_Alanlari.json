@@ -1,0 +1,92 @@
+{
+   "traktor_id": "2025_001_TR2",
+   "veri_alanlari": {
+      "EkimMesafesi": {
+         "tip": "sayisal"
+      },
+      "TohumMesafesi": {
+         "tip": "sayisal"
+      },
+      "Traktor_Hizi": {
+         "tip": "sayisal"
+      },
+      "Ekim_Hizi": {
+         "tip": "sayisal"
+      },
+      "akis1": {
+         "tip": "sayisal"
+      },
+      "akis2": {
+         "tip": "sayisal"
+      },
+      "akis3": {
+         "tip": "sayisal"
+      },
+      "akis4": {
+         "tip": "sayisal"
+      },
+      "akis5": {
+         "tip": "sayisal"
+      },
+      "akis6": {
+         "tip": "sayisal"
+      },
+      "akis7": {
+         "tip": "sayisal"
+      },
+      "akis8": {
+         "tip": "sayisal"
+      },
+      "Makine_Boyu": {
+         "tip": "sayisal"
+      },
+      "Selenoid1": {
+         "tip": "sayisal"
+      },
+      "Selenoid2": {
+         "tip": "sayisal"
+      },
+      "Selenoid3": {
+         "tip": "sayisal"
+      },
+      "Selenoid4": {
+         "tip": "sayisal"
+      },
+      "Selenoid5": {
+         "tip": "sayisal"
+      },
+      "Selenoid6": {
+         "tip": "sayisal"
+      },
+      "Selenoid7": {
+         "tip": "sayisal"
+      },
+      "Selenoid8": {
+         "tip": "sayisal"
+      }
+   },
+   "guncel_degerler": {
+      "Traktör": "b",
+      "EkimMesafesi": 30.0,
+      "TohumMesafesi": 20.0,
+      "Traktor_Hizi": 15.0,
+      "Ekim_Hizi": 63.0,
+      "akis1": 1.0,
+      "akis2": 0.0,
+      "akis3": 1.0,
+      "akis4": 0.0,
+      "akis5": 1.0,
+      "akis6": 0.0,
+      "akis7": 1.0,
+      "akis8": 0.0,
+      "Makine_Boyu": 4200.0,
+      "Selenoid1": 0.0,
+      "Selenoid2": 0.0,
+      "Selenoid3": 0.0,
+      "Selenoid4": 0.0,
+      "Selenoid5": 0.0,
+      "Selenoid6": 0.0,
+      "Selenoid7": 0.0,
+      "Selenoid8": 0.0
+   }
+}

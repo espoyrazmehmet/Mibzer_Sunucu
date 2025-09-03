@@ -1,0 +1,56 @@
+{
+  "a": {
+    "sifre": "a",
+    "kullanici_id": "2025_001",
+    "traktorler": [
+      "a",
+      "b"
+    ],
+    "traktor_idleri": [
+      {
+        "traktor": "a",
+        "id": "2025_001_TR1"
+      },
+      {
+        "traktor": "b",
+        "id": "2025_001_TR2"
+      }
+    ]
+  },
+  "b": {
+    "sifre": "b",
+    "kullanici_id": "2025_002",
+    "traktorler": [
+      "h",
+      "c"
+    ],
+    "traktor_idleri": [
+      {
+        "traktor": "h",
+        "id": "2025_002_TR1"
+      },
+      {
+        "traktor": "c",
+        "id": "2025_002_TR2"
+      }
+    ]
+  },
+  "espoyrazmehmet@gmail.com": {
+    "sifre": "980086",
+    "kullanici_id": "2025_003",
+    "traktorler": [
+      "TürkTraktör",
+      " MasseyFerguson"
+    ],
+    "traktor_idleri": [
+      {
+        "traktor": "TürkTraktör",
+        "id": "2025_003_TR1"
+      },
+      {
+        "traktor": " MasseyFerguson",
+        "id": "2025_003_TR2"
+      }
+    ]
+  }
+}
